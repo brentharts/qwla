@@ -495,7 +495,7 @@ Source: the `spectre` fork (`SPECTRE_BALL_CYLINDER.md`): the `k = 3` patch wrapp
 - Not done: any quantum quantity; the ledger of the bent ball (strain 0.54 to 1.72 in area at the seam); `k` above 5; an explanation of why the first gap and the face have equal area only at `k = 3`.
 Pass: the ledger identity and the 9g comparison, with a table of deficits against gap angle. **Done.**
 
-### Stage 12: the gauged joint model, the seam as a flux boundary, and hats at negative cone points (`gauge_seam.py`, `GAUGE_SEAM.md`; computations in `spectre-monotile-py/research/toymodel_v13`, 56 checks; **Exact** on small graphs and finite patches)
+### Stage 12: the gauged joint model, the seam as a flux boundary, and hats at negative cone points (`gauge_seam.py`, `GAUGE_SEAM.md`; computations in `spectre-monotile-py/research/toymodel_v13`, 61 checks; **Exact** on small graphs and finite patches)
 Source: Appendix D of `quantgravbits_arealaw.tex`, a Z2 law at each cone point, `G_p = (-1)^(1 - sigma_p) prod tau^x = +1`, and the seam of Stage 11.
 - *The law (Exact, Pauli algebra on 12 + 30 qubits).* `2^30 = 2^|E|` physical states (not `2^31`), only the 2048 even tilings. The dressed ring flip anticommutes with the laws at the 5 neighbours and no dressing repairs it on a closed sphere; the gauge-invariant move is the pair move `X_p X_q tau^z_pq` (30, connecting all even tilings). The dipole term `tau^z tau^z` cannot be kept (**Negative**); with `tau^x tau^x`, the triangle strings and the pair moves every gauge-invariant Pauli operator is generated (rank 72).
 - *Entanglement (Exact, K4 and the octahedron, 108 ground states).* The physical space is the link fluxes, so the geometry-matter entropy is the Shannon entropy of the tilings. The bound `S <= (|dR| - 1) ln 2` fails by `ln 2` at single vertices (46 and 49 of 54 ground states) and holds per charge sector; a random physical state breaks it, so it is not a consequence of the law.
@@ -505,7 +505,8 @@ Source: Appendix D of `quantgravbits_arealaw.tex`, a Z2 law at each cone point, 
 - *Closed surfaces (Exact, searches exhausted).* No octahedral sphere of six squares and hexagons has a hat tiling without holes (`T <= 37`; **Negative**). The truncated octahedron with two opposite squares open is tiled by 8 hats that cover the other four squares. And the Hat Trick is one of a family: the (3, 0) subdivision of any triangulated surface `G` with the tiles at its vertices open has exactly `2^|V(G)|` one-handed tilings, `3 |F(G)|` hats, and `7 |F(G)| - sum sigma_p sigma_q` vertices (eight surfaces: genus 0 to 2, holes of 3 to 10 kites, up to 14 bits). This is the register on an arbitrary graph that Stages 3 and 9c had only on the icosahedron.
 - *Pairs on any register (Exact).* In every tiling of the eight surfaces a pair sits on the edge `pq` of `G` iff both bits are 0, and a ring in state 1 has its flat vertices on the hole.
 - *The level-2 gap (Counted; the model is a Definition away from the icosahedron).* The uniform-flux Majorana model on icosahedral, octahedral and tetrahedral subdivisions up to 4002 sites keeps a gap (1.73, 1.68, 1.52; no mode below 1 at 29 sizes), and the entropy of graph balls is 0.072 to 0.074 nats per cut edge with a volume term below 0.0003: the volume term of Stage 9k at 12 sites (0.028) is a finite-size effect in this model.
-- Not done: any size dependence of the gauge results; couplings on the new registers; a derivation of the seam coupling; the skein derivation of the quadratic model beyond the icosahedron.
+- *Couplings on any register (Exact distances; the metric is a Definition).* Geodesics of the flat kite metric by unfolding; the classical unsatisfied share is 0.215 to 0.363 on six registers, 0.363 on the icosahedron as with the round-sphere metric of Stage 3. The joint model is defined on any triangulated surface.
+- Not done: any size dependence of the gauge results; quantum ground states on the new registers; a derivation of the seam coupling; the skein derivation of the quadratic model beyond the icosahedron.
 Pass: the law, the bound and the seam decided on exact small cases, and the valence-8 question answered. **Done.**
 
 ## 3. Decisions and kill criteria
@@ -522,7 +523,7 @@ Pass: the law, the bound and the seam decided on exact small cases, and the vale
 | 10 | Couplings do not close under a sphere ladder (no hat size beyond `GP(3,0)`) | Scale ladder is planar only |
 | 11 | The seam deficits depend on `k` and no gap is stable across patch orders | Treat the seam ledger as a property of one finite patch; keep only the `-660` identity, which holds for every flat pentagon |
 | 12 | The seam sectors are not degenerate at larger size, or the seam coupling cannot be derived | Keep the Gauss law and the pair move as kinematics; drop the reading of the seam as a puncture |
-| 12 | On the registers of other triangulations the couplings (once a metric is chosen) differ in kind from the icosahedron's | Keep them as registers of geometry only; the matter model stays on the Hat Trick sphere |
+| 12 | A register larger than the icosahedron's shows no ground-state entanglement between geometry and matter beyond the Shannon entropy forced by the Gauss law | The matter model adds nothing at scale; keep the registers and the level-2 model |
 
 ## 4. How the documents here fit together
 

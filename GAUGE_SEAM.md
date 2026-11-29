@@ -1,6 +1,6 @@
 # The gauged joint model, the seam as a flux boundary, and hats at negative cone points
 
-Notes for Stage 12 of `ROADMAP_QUANTUM_GRAVITY.md`. The computations are in `spectre-monotile-py/research/toymodel_v13` (twelve scripts, 56 checks; full numbers in its `README.md`); `gauge_seam.py --tests-only` runs them from here. Labels: **Exact**, **Counted**, **Negative**, **Definition**, **Hypothesis**. Nothing here is a statement about quantum gravity. The starting point is Appendix D of `quantgravbits_arealaw.tex`, which promotes the edge pair qubits of the Hat Trick sphere to Z2 links with a law at each cone point, `G_p = (-1)^(1 - sigma_p) prod_(e at p) tau^x_e = +1`.
+Notes for Stage 12 of `ROADMAP_QUANTUM_GRAVITY.md`. The computations are in `spectre-monotile-py/research/toymodel_v13` (thirteen scripts, 61 checks; full numbers in its `README.md`); `gauge_seam.py --tests-only` runs them from here. Labels: **Exact**, **Counted**, **Negative**, **Definition**, **Hypothesis**. Nothing here is a statement about quantum gravity. The starting point is Appendix D of `quantgravbits_arealaw.tex`, which promotes the edge pair qubits of the Hat Trick sphere to Z2 links with a law at each cone point, `G_p = (-1)^(1 - sigma_p) prod_(e at p) tau^x_e = +1`.
 
 ## 1. The law as a Pauli algebra (**Exact**)
 
@@ -53,6 +53,7 @@ Nothing derives `t`, and the near-degenerate pair of section 3 is not shown to b
 * **Hats at cone points, with two holes.** The truncated octahedron (`T = 3`) with two opposite squares open is tiled by 8 hats of one hand, in 4 ways; the other four squares are covered, two hats with two kites each.
 * **The Hat Trick on any triangulated surface.** Cut every triangle of a closed oriented triangulated surface `G` into 9 and leave the tiles at its vertices open. On eight surfaces (tetrahedron, bipyramid, octahedron, a 7-vertex torus, a random sphere with heptagons, a genus-2 surface with decagons, the icosahedron, a 14-vertex sphere with octagons) there are exactly `2^|V(G)|` hat tilings of one hand, `3 |F(G)|` hats, and the hat complex has `7 |F(G)| - sum_(pq in E(G)) sigma_p sigma_q` vertices in every tiling. The figure shows `G` = octahedron: six square holes, 24 hats, 64 tilings; (a) all rings in state 0, (b) one ring of 4 hats flipped.
 * **Pairs.** In every tiling of the eight surfaces two flat vertices meet exactly on the edges `pq` of `G` with both bits 0, and the hats of a ring in state 1 have their flat vertices on the hole: the slot rule and the Gauss law of sections 1 to 3 are defined on any `G`.
+* **Couplings.** With the geodesic distance of the flat kite metric (a **Definition**; the earlier work on the icosahedron used the round sphere), computed exactly by unfolding, the dipole couplings give a classical unsatisfied share `f` of 0.215 (tetrahedron), 0.251, 0.280 (octahedron), 0.341 (torus), 0.283 and 0.363 (icosahedron; 0.363 and 0.368 with the round-sphere metrics). Every register is frustrated, and every term of the joint and gauged Hamiltonians is defined on any triangulated surface.
 * So the 12-bit register is one member of a family with any number of bits, holes of any degree from 3 to 10 (curvature of either sign) and any genus tested. The holes still do not move.
 
 ## 5c. The level-2 gap on large triangulations (**Counted**; the model is a **Definition** away from the icosahedron)
@@ -64,9 +65,9 @@ The uniform-flux Majorana model `H_2(G)` on the `(n, 0)` and `(n, n)` subdivisio
 * No size dependence: K4, the octahedron and the icosahedron only.
 * The gauge model has no `SU(2)_k` structure; its link to the puncture model is by analogy.
 * The patches around covered negative cone points are finite; on closed surfaces negative cone points appear only as holes (heptagons, octagons, decagons in section 5b).
-* The couplings `W` on the registers of section 5b (they need a metric), and level-2 families with negative cone points or higher genus, are not computed.
+* Quantum ground states on registers other than the icosahedron, and level-2 families with negative cone points or higher genus, are not computed.
 
 ## 7. Reproduce
 
-    SPECTRE_MONOTILE_DIR=../spectre-monotile-py python3 gauge_seam.py --tests-only     # 56 checks, about 1.5 minutes
+    SPECTRE_MONOTILE_DIR=../spectre-monotile-py python3 gauge_seam.py --tests-only     # 61 checks, about 1.5 minutes
     python3 gauge_seam.py --list

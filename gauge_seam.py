@@ -4,7 +4,7 @@ Stage 12 of ROADMAP_QUANTUM_GRAVITY.md: the gauged joint model, the seam as a fl
 Notes: `GAUGE_SEAM.md`.  The computations live in `spectre-monotile-py/research/toymodel_v13` (scripts `t13_*.py`, each with its own checks);
 this file runs them from here, as `cone_ledger.py` does for ballgen.  Set SPECTRE_MONOTILE_DIR to a clone (default: a sibling directory).
 
-    python3 gauge_seam.py --tests-only        # all checks of the twelve scripts (about a minute and a half)
+    python3 gauge_seam.py --tests-only        # all checks of the thirteen scripts (about a minute and a half)
     python3 gauge_seam.py --list              # what each script checks
 
 Labels as in the roadmap: **Exact**, **Counted**, **Negative**, **Hypothesis**.  Nothing here is a derivation of quantum gravity.
@@ -26,6 +26,7 @@ SCRIPTS = [
     ("t13_zero_modes", "S8", "level-2 zero modes: det A = (perfect matchings)^2 on a triangulated sphere"),
     ("t13_pairs_general", "S10", "the pair rule (a pair on pq iff both bits are 0) on the register of any triangulation"),
     ("t13_majorana_gap", "S11", "the level-2 Majorana model on large triangulated spheres: the gap stays open, the entropy is a boundary law"),
+    ("t13_couplings", "S12", "exact geodesics of the flat kite metric; dipole couplings and classical frustration on every register"),
     ("t13_square_sphere", "S9", "closed surfaces: no hole-free tiling of square-and-hexagon spheres; 2^V tilings on the (3,0) subdivision of any triangulation"),
 ]
 

@@ -6,7 +6,7 @@
 
 ## Latest result: a Z2 Gauss law on the cone points, corrected; and hats do tile around a negative cone point
 
-Appendix D of `quantgravbits_arealaw.tex` ties the pair qubits of the Hat Trick sphere to the cone-point bits by a Z2 law. Tested exactly (`spectre-monotile-py/research/toymodel_v13`, 56 checks, run from here by `gauge_seam.py --tests-only`), it stands with corrections, and it leads to a new fact about the hat. Full account in [`GAUGE_SEAM.md`](GAUGE_SEAM.md); labels in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 12).
+Appendix D of `quantgravbits_arealaw.tex` ties the pair qubits of the Hat Trick sphere to the cone-point bits by a Z2 law. Tested exactly (`spectre-monotile-py/research/toymodel_v13`, 61 checks, run from here by `gauge_seam.py --tests-only`), it stands with corrections, and it leads to a new fact about the hat. Full account in [`GAUGE_SEAM.md`](GAUGE_SEAM.md); labels in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 12).
 
 ![Hats around a cone point of 480 degrees](figures/cone_480.png)
 
