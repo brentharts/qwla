@@ -4,7 +4,7 @@ Stage 12 of ROADMAP_QUANTUM_GRAVITY.md: the gauged joint model, the seam as a fl
 Notes: `GAUGE_SEAM.md`.  The computations live in `spectre-monotile-py/research/toymodel_v13` (scripts `t13_*.py`, each with its own checks);
 this file runs them from here, as `cone_ledger.py` does for ballgen.  Set SPECTRE_MONOTILE_DIR to a clone (default: a sibling directory).
 
-    python3 gauge_seam.py --tests-only        # all checks of the ten scripts (about a minute and a half)
+    python3 gauge_seam.py --tests-only        # all checks of the twelve scripts (about a minute and a half)
     python3 gauge_seam.py --list              # what each script checks
 
 Labels as in the roadmap: **Exact**, **Counted**, **Negative**, **Hypothesis**.  Nothing here is a derivation of quantum gravity.
@@ -24,6 +24,8 @@ SCRIPTS = [
     ("t13_bitkept", "S4B/S5B", "the same with the replaced pentagon's bit kept: a 13th site, one family with the variant above"),
     ("t13_cone_cover", "S7", "hats around a cone point: 480 and 540 degrees are tileable with both hands, odd valence at a hexagon centre never"),
     ("t13_zero_modes", "S8", "level-2 zero modes: det A = (perfect matchings)^2 on a triangulated sphere"),
+    ("t13_pairs_general", "S10", "the pair rule (a pair on pq iff both bits are 0) on the register of any triangulation"),
+    ("t13_majorana_gap", "S11", "the level-2 Majorana model on large triangulated spheres: the gap stays open, the entropy is a boundary law"),
     ("t13_square_sphere", "S9", "closed surfaces: no hole-free tiling of square-and-hexagon spheres; 2^V tilings on the (3,0) subdivision of any triangulation"),
 ]
 

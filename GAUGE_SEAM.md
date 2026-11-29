@@ -1,6 +1,6 @@
 # The gauged joint model, the seam as a flux boundary, and hats at negative cone points
 
-Notes for Stage 12 of `ROADMAP_QUANTUM_GRAVITY.md`. The computations are in `spectre-monotile-py/research/toymodel_v13` (ten scripts, 51 checks; full numbers in its `README.md`); `gauge_seam.py --tests-only` runs them from here. Labels: **Exact**, **Counted**, **Negative**, **Definition**, **Hypothesis**. Nothing here is a statement about quantum gravity. The starting point is Appendix D of `quantgravbits_arealaw.tex`, which promotes the edge pair qubits of the Hat Trick sphere to Z2 links with a law at each cone point, `G_p = (-1)^(1 - sigma_p) prod_(e at p) tau^x_e = +1`.
+Notes for Stage 12 of `ROADMAP_QUANTUM_GRAVITY.md`. The computations are in `spectre-monotile-py/research/toymodel_v13` (twelve scripts, 56 checks; full numbers in its `README.md`); `gauge_seam.py --tests-only` runs them from here. Labels: **Exact**, **Counted**, **Negative**, **Definition**, **Hypothesis**. Nothing here is a statement about quantum gravity. The starting point is Appendix D of `quantgravbits_arealaw.tex`, which promotes the edge pair qubits of the Hat Trick sphere to Z2 links with a law at each cone point, `G_p = (-1)^(1 - sigma_p) prod_(e at p) tau^x_e = +1`.
 
 ## 1. The law as a Pauli algebra (**Exact**)
 
@@ -52,17 +52,21 @@ Nothing derives `t`, and the near-degenerate pair of section 3 is not shown to b
 * **No hole-free tiling.** No octahedral sphere of six squares and hexagons (`(a, b)` with `T <= 37`, 16 spheres) has a hat tiling without holes, with one hand or both. (**Negative** for the hypothesis that followed from the local covers.)
 * **Hats at cone points, with two holes.** The truncated octahedron (`T = 3`) with two opposite squares open is tiled by 8 hats of one hand, in 4 ways; the other four squares are covered, two hats with two kites each.
 * **The Hat Trick on any triangulated surface.** Cut every triangle of a closed oriented triangulated surface `G` into 9 and leave the tiles at its vertices open. On eight surfaces (tetrahedron, bipyramid, octahedron, a 7-vertex torus, a random sphere with heptagons, a genus-2 surface with decagons, the icosahedron, a 14-vertex sphere with octagons) there are exactly `2^|V(G)|` hat tilings of one hand, `3 |F(G)|` hats, and the hat complex has `7 |F(G)| - sum_(pq in E(G)) sigma_p sigma_q` vertices in every tiling. The figure shows `G` = octahedron: six square holes, 24 hats, 64 tilings; (a) all rings in state 0, (b) one ring of 4 hats flipped.
+* **Pairs.** In every tiling of the eight surfaces two flat vertices meet exactly on the edges `pq` of `G` with both bits 0, and the hats of a ring in state 1 have their flat vertices on the hole: the slot rule and the Gauss law of sections 1 to 3 are defined on any `G`.
 * So the 12-bit register is one member of a family with any number of bits, holes of any degree from 3 to 10 (curvature of either sign) and any genus tested. The holes still do not move.
+
+## 5c. The level-2 gap on large triangulations (**Counted**; the model is a **Definition** away from the icosahedron)
+
+The uniform-flux Majorana model `H_2(G)` on the `(n, 0)` and `(n, n)` subdivisions of the icosahedron, octahedron and tetrahedron, up to 4002 sites: the smallest single-particle energy converges to 1.73, 1.68 and 1.52, with no mode below 1 at any of 29 sizes. The entropy of graph balls fits `alpha |dR| + beta |R| + c` with `alpha` = 0.072 to 0.074 nats per cut edge, `|beta| <= 0.0003`, `R^2 >= 0.998`. So the gap that the paper's level-2 boundary bound assumes holds on these families, and the boundary law is seen directly. That this quadratic model is the skein Hamiltonian of a general `G` is derived only for the icosahedron.
 
 ## 6. What is not shown
 
 * No size dependence: K4, the octahedron and the icosahedron only.
 * The gauge model has no `SU(2)_k` structure; its link to the puncture model is by analogy.
 * The patches around covered negative cone points are finite; on closed surfaces negative cone points appear only as holes (heptagons, octagons, decagons in section 5b).
-* Pair qubits, couplings and the level-2 model on the registers of section 5b are not computed.
-* The area bound of the paper also needs a gap of the level-2 model that stays open as the number of cone points grows; not tested.
+* The couplings `W` on the registers of section 5b (they need a metric), and level-2 families with negative cone points or higher genus, are not computed.
 
 ## 7. Reproduce
 
-    SPECTRE_MONOTILE_DIR=../spectre-monotile-py python3 gauge_seam.py --tests-only     # 51 checks, about 1.5 minutes
+    SPECTRE_MONOTILE_DIR=../spectre-monotile-py python3 gauge_seam.py --tests-only     # 56 checks, about 1.5 minutes
     python3 gauge_seam.py --list

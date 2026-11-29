@@ -6,7 +6,7 @@
 
 ## Latest result: a Z2 Gauss law on the cone points, corrected; and hats do tile around a negative cone point
 
-Appendix D of `quantgravbits_arealaw.tex` ties the pair qubits of the Hat Trick sphere to the cone-point bits by a Z2 law. Tested exactly (`spectre-monotile-py/research/toymodel_v13`, 51 checks, run from here by `gauge_seam.py --tests-only`), it stands with corrections, and it leads to a new fact about the hat. Full account in [`GAUGE_SEAM.md`](GAUGE_SEAM.md); labels in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 12).
+Appendix D of `quantgravbits_arealaw.tex` ties the pair qubits of the Hat Trick sphere to the cone-point bits by a Z2 law. Tested exactly (`spectre-monotile-py/research/toymodel_v13`, 56 checks, run from here by `gauge_seam.py --tests-only`), it stands with corrections, and it leads to a new fact about the hat. Full account in [`GAUGE_SEAM.md`](GAUGE_SEAM.md); labels in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 12).
 
 ![Hats around a cone point of 480 degrees](figures/cone_480.png)
 
@@ -17,6 +17,8 @@ Appendix D of `quantgravbits_arealaw.tex` ties the pair qubits of the Hat Trick 
 - **The seam.** A cone point replaced by a gap (Stage 11) carries the flux and makes single ring flips gauge-invariant; in the puncture model it leaves an unpaired Majorana on the rim.
 - **Curvature.** A hat has 2 or 4 kites at a hexagon centre, so pentagons and heptagons can only be holes; cone points of 480 and 540 degrees are tileable with both hands (the 480 cone to radius 90).
 - **Any triangulated surface is a register.** Cut each triangle into 9 and leave the tiles at the vertices open: exactly `2^V` hat tilings, one bit per vertex, with the Hat Trick's vertex count on the edges of the triangulation (eight surfaces, genus 0 to 2, up to 14 bits; `figures/square_hat_trick.png` shows the octahedron). A sphere of squares and hexagons with no holes has no hat tiling (`T <= 37`).
+
+- **Level 2 at scale.** On spheres with up to 4002 cone points the uniform-flux Majorana model keeps its gap and the entropy of a region is 0.073 nats per cut edge with no volume term.
 
 Limits: the gauge results are on K4, the octahedron and the icosahedron only; covered negative cone points are finite patches (on closed surfaces they are holes); the seam's coupling is a definition.
 
