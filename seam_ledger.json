@@ -1,0 +1,75 @@
+{
+ "table": [
+  {
+   "alpha": 30,
+   "cone_angle": 570.0,
+   "deficit": -210.0,
+   "deficit_relaxed": -221.01,
+   "passes_9g": false
+  },
+  {
+   "alpha": 60,
+   "cone_angle": 540.0,
+   "deficit": -180.0,
+   "deficit_relaxed": -191.01,
+   "passes_9g": false
+  },
+  {
+   "alpha": 90,
+   "cone_angle": 510.0,
+   "deficit": -150.0,
+   "deficit_relaxed": -161.01,
+   "passes_9g": false
+  },
+  {
+   "alpha": 120,
+   "cone_angle": 480.0,
+   "deficit": -120.0,
+   "deficit_relaxed": -131.01,
+   "passes_9g": false
+  },
+  {
+   "alpha": 150,
+   "cone_angle": 450.0,
+   "deficit": -90.0,
+   "deficit_relaxed": -101.01,
+   "passes_9g": false
+  },
+  {
+   "alpha": 180,
+   "cone_angle": 420.0,
+   "deficit": -60.0,
+   "deficit_relaxed": -71.01,
+   "passes_9g": false
+  },
+  {
+   "alpha": 240,
+   "cone_angle": 360.0,
+   "deficit": 0.0,
+   "deficit_relaxed": -11.01,
+   "passes_9g": true
+  },
+  {
+   "alpha": 270,
+   "cone_angle": 330.0,
+   "deficit": 30.0,
+   "deficit_relaxed": 18.99,
+   "passes_9g": true
+  }
+ ],
+ "recorded_gaps": {
+  "windows": 24,
+  "convex": 16,
+  "angle_multiple_of_30": true,
+  "angle_sum_540": true,
+  "deficit_negative": 114,
+  "deficit_zero": 6,
+  "deficit_positive": 0,
+  "per_k": {
+   "2": 3,
+   "3": 5,
+   "4": 8,
+   "5": 8
+  }
+ }
+}

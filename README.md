@@ -4,6 +4,38 @@
 
 ---
 
+## Latest result: a Z2 Gauss law on the cone points, corrected; and hats do tile around a negative cone point
+
+Appendix D of `quantgravbits_arealaw.tex` ties the pair qubits of the Hat Trick sphere to the cone-point bits by a Z2 law. Tested exactly (`spectre-monotile-py/research/toymodel_v13`, 51 checks, run from here by `gauge_seam.py --tests-only`), it stands with corrections, and it leads to a new fact about the hat. Full account in [`GAUGE_SEAM.md`](GAUGE_SEAM.md); labels in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 12).
+
+![Hats around a cone point of 480 degrees](figures/cone_480.png)
+
+**Figure.** The cone of 480 degrees at a hexagon centre of the hat's kite grid (deficit -120), drawn with its angle scaled by 3/4 so that it closes in the plane. (a) Four hats share the cone point; orange hats are reflected. (b) With the 8 apex kites left open, a ring of 8 hats closes around the octagon, as the ring of 5 does around a pentagon of the Hat Trick.
+
+- **The law.** `2^30` physical states, not `2^31`; a single ring flip cannot be made gauge-invariant on a closed sphere; the pair move `X_p X_q tau^z_pq` can; the `tau^z tau^z` dipole term cannot be kept.
+- **The area bound.** `S <= (|dR| - 1) ln 2` fails by `ln 2` at single vertices and holds per charge sector, for ground states on K4 and the octahedron and not for random states.
+- **The seam.** A cone point replaced by a gap (Stage 11) carries the flux and makes single ring flips gauge-invariant; in the puncture model it leaves an unpaired Majorana on the rim.
+- **Curvature.** A hat has 2 or 4 kites at a hexagon centre, so pentagons and heptagons can only be holes; cone points of 480 and 540 degrees are tileable with both hands (the 480 cone to radius 90).
+- **Any triangulated surface is a register.** Cut each triangle into 9 and leave the tiles at the vertices open: exactly `2^V` hat tilings, one bit per vertex, with the Hat Trick's vertex count on the edges of the triangulation (eight surfaces, genus 0 to 2, up to 14 bits; `figures/square_hat_trick.png` shows the octahedron). A sphere of squares and hexagons with no holes has no hat tiling (`T <= 37`).
+
+Limits: the gauge results are on K4, the octahedron and the icosahedron only; covered negative cone points are finite patches (on closed surfaces they are holes); the seam's coupling is a definition.
+
+---
+
+## Latest result: a Hat Trick pentagon glued into a wrapped Spectre patch has a seam with total curvature -660
+
+Wrap the `k = 3` Spectre patch around a cylinder and the covered set encloses a flat pentagonal gap, first at 433.197 degrees of wrap, with corner angles 120, 90, 120, 90, 120 (geometry in `brentharts/spectre`, `SPECTRE_BALL_CYLINDER.md`). Gluing one pentagon of the Hat Trick ball into it leaves cone points at the five seam corners with deficit `alpha + beta - 360`; for any flat pentagon they add to **-660**, minus the 11 x 60 that the ball keeps, so the total is 0 (an annulus). Full account in [`SEAM_CONES.md`](SEAM_CONES.md); labels in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 11); `python3 seam_ledger.py --tests-only` (7 checks).
+
+![The wrapped patch with a ball pentagon glued into its first gap](figures/seam_glue_3d.png)
+
+- **Opposite regime to Stage 9g.** Its closure test `A + B <= 360` means non-negative deficits; every corner of a convex gap fails it (cone angles 480 and 510).
+- **Not a sphere.** The `n - 3` moduli count of Stage 7 is for spheres; it is not applied here.
+- **Depends on `k`.** The first pentagonal gap is `k = 3`-specific (`k = 2`: reflex 90/240/30/120/60 at 371.357; `k = 5`: 60/120/150/120/90 at 371.458), though 120/90/120/90/120 recurs at `k = 3, 4, 5`. The -660 does not change.
+
+Limits: classical geometry only, flat-model deficits, `k` up to 5 on a sweep, no quantum quantity.
+
+---
+
 ## Latest result: on the sphere, flips are 12 bits, and the hat's hand is not the arrow of the flux
 
 On the Hat Trick ball (60 hats, 12 pentagons) every flip of the tiling is closed, and the model that follows has two separate kinds of handedness. The full account with figures is in [`HAT_TIME.md`](HAT_TIME.md); numbers and labels are in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 3 and Stage 9c).
