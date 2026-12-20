@@ -553,6 +553,17 @@ Source: Appendix D of `quantgravbits_arealaw.tex`, a Z2 law at each cone point, 
 - Not done: any size dependence of the gauge results; quantum ground states on the new registers; a derivation of the seam coupling; the skein derivation of the quadratic model beyond the icosahedron.
 Pass: the law, the bound and the seam decided on exact small cases, and the valence-8 question answered. **Done.**
 
+### Stage 13: Majoranas on the corners of the Hat Trick ball; one number field for the inflation and the ribbon (`corner_majorana.py`, `inflation_field.py`, `CORNER_MAJORANA.md`; **Exact** for the counts and the field, **Numeric** for the energies)
+Source: the bipartite vertex graphs of `spectre-monotile-py/spectre_colors.py` and `einstein_tiling/hat_colors.py`, and the level-2 flux of Stage 9c.
+- *The graph (Definition; one Negative).* True hat corners, hat outlines, hats and holes as faces: `V = 380`, `E = 450`, `F = 72`, hats 13-gons, holes 10-gons. With every kite corner kept the graph is bipartite on any surface (kite corners alternate midpoint / non-midpoint), so the pentagons are **not** odd faces: the guess that cone points frustrate the chessboard is wrong.
+- *The model (Definition; Lieb's rule Numeric).* One Majorana per corner, a Z2 gauge field, `prod_f W_f = 1`. On rings the best flux is `-(-1)^(L/2)` for even `L`, and `+-i` tie at odd `L` (Yao-Kivelson). Unflipped ball: uniform chirality is lowest (below 40 random sectors); reversing two hats costs 0.008 (adjacent) to 0.014 (apart), two holes 0.10; `E(w) = E(-w)` exactly, so the tiling does not choose the chirality (the computation behind the symmetry argument of Stage 9c).
+- *A ring bit moves the odd face (Exact).* Flipping a ring makes its hats 14-gons and its hole a 5-gon. Over all 4096 tilings: `V = 380 - n_adj`; odd faces `= 60 - 4n + 2 n_adj`; uniform chirality is allowed iff `n_adj` is even (2016 tilings force one defect, always one reversed hat). Against Stage 12's even tilings: 1056 allowed, 992 forced.
+- *The coupling (Numeric fit, Exact projection).* `E0 = -128.795 - 0.0994 n + 0.3457 n_adj + 0.0103 [n_adj odd]`, residual 0.043 of 9.51. On the 132 singlets: `const + 0.115 sum S_i.S_j`, the Heisenberg model of `ring_bits.py`, with `J` now set by the fermions.
+- *The field (Exact).* `lambda = (sqrt6 + sqrt10)/2`, `lambda^2 = 4 + sqrt15` (unit of `Q(sqrt15)`); the ribbon's `5 + 2 sqrt6` is the unit of `Q(sqrt6)`, a subfield of the inflation's `K = Q(sqrt6, sqrt10)`; ribbon periods mod `p` divide `p - (6/p)`, the first coordinate of the Frobenius of `p` in `K`.
+- *Below the bulk (Numeric).* Unflipped ball: exactly 12 Majorana modes at one energy below a gap (x2.64); in the cone-point basis `h^2 = -eps^2 I` and all 20 icosahedron triangles carry one flux, the structure of the level-2 model of Stage 9c, but with second-neighbour hopping half the first and the modes spread over the ball (not bound to the holes). The all-flipped ball has no such cluster.
+- Not done: a graph or coupling that binds the 12 modes to the cone points; other surfaces; any Spectre sphere; where `Q(sqrt10)` enters.
+Pass: the coupling of the cone points derived from a matter model on the tiling, and the parity rule for its chirality. **Done.**
+
 ## 3. Decisions and kill criteria
 
 | After stage | If this happens | Then |

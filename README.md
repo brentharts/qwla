@@ -4,6 +4,21 @@
 
 ---
 
+## Latest result: Majoranas on the hat corners set the coupling of the 12 cone points, and a ring bit moves the chirality onto its cone point
+
+Put one Majorana fermion on each corner of the 60 hats of the Hat Trick ball, with a Z2 gauge field on the hat edges. A hat is a 13-gon, an odd face, so its flux is `+i` or `-i`. As in the Yao-Kivelson model the two tie exactly and the ground state picks one chirality for the whole ball (`corner_majorana.py`, Stage 13; full account in [`CORNER_MAJORANA.md`](CORNER_MAJORANA.md)).
+
+![Lieb's rule, chirality costs, and the coupling of the cone points](figures/corner_majorana.png)
+
+- **A ring bit moves the odd face.** Flipping a ring makes its 5 hats 14-gons and its hole a 5-gon, so the chirality moves from the hats around a cone point onto the cone point itself. Uniform chirality is allowed exactly when the number `n_adj` of flipped neighbouring pairs is even; otherwise the sphere forces one defect (2016 of 4096 tilings).
+- **The fermions couple the bits like the vertex count.** Over all 4096 tilings `E0 = -128.795 - 0.099 n + 0.346 n_adj + 0.010 [n_adj odd]` (residual 0.04 of 9.5). On the 132 singlets this is the icosahedral Heisenberg model of `ring_bits.py`, with `J = 0.115` now set by the matter on the tiling.
+- **Below the bulk, the level-2 structure.** Exactly 12 Majorana modes sit at one energy under a gap; in the basis of the 12 cone points their Hamiltonian squares to a multiple of the identity and puts one flux through all 20 icosahedron triangles, as the level-2 model of Stage 9c does, but with second-neighbour hopping and modes spread over the ball.
+- **One number field.** The Spectre's inflation `(sqrt6 + sqrt10)/2` and the ribbon's `5 + 2 sqrt6` live in `Q(sqrt6, sqrt10)`; the ribbon's period mod `p` follows `(6/p)` (`inflation_field.py`).
+
+Limits: the graph, the unit couplings and the fermions are definitions; one sphere; the hat only; the 12 low modes are not bound to the cone points.
+
+---
+
 ## Latest result: the turns of a ribbon are a Sturmian word, one slope for every ribbon, and its diffraction is pure point
 
 The word a ribbon spells (Stage 9v) is a concatenation of three blocks `ys`, `xss`, `yss`. Read as turn against straight it is balanced with complexity `k + 1`, and every chain word of the network up to level 8 (32365 words of 100 letters or more) is a factor of the coding of one circle rotation, of slope `alpha = 0.3670071 +- 0.0000006`, and the slope is derived exactly: the two-level rule of Stage 10f gives the block substitution `[[2, 3], [5, 8]]` (even levels) and `[[3, 4], [5, 7]]` (odd), both with eigenvalue `5 + 2 sqrt6 = (sqrt2 + sqrt3)^2`, the growth of the longest chain over two levels, and both with `alpha = 2 - 2 sqrt6 / 3` exactly (`ribbon_slope.py --tests`, Stage 10i). Its Bragg peaks sit at `m alpha` with the Sturmian intensities `N (sin pi m alpha / pi m)^2` to within 1%. Full account in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 10h); `python3 ribbon_diffraction.py --tests` (level 7, about a minute). The note that prompted this, on primes, the monotile and shtukas, is [`PRIMES_AND_MONOTILES.md`](PRIMES_AND_MONOTILES.md).
