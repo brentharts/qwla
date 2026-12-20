@@ -1,0 +1,499 @@
+{
+ "level": 7,
+ "mystics": 242047,
+ "chains": 38555,
+ "levels": {
+  "2": {
+   "D": {
+    "words": [
+     "xss"
+    ],
+    "occurrences": 16006,
+    "turns_letters": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "F": {
+    "words": [
+     "xss"
+    ],
+    "occurrences": 130976,
+    "turns_letters": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "G": {
+    "words": [
+     "ys"
+    ],
+    "occurrences": 190912,
+    "turns_letters": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "L": {
+    "words": [
+     "xss"
+    ],
+    "occurrences": 992,
+    "turns_letters": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "S": {
+    "words": [
+     "xss"
+    ],
+    "occurrences": 188299,
+    "turns_letters": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "T": {
+    "words": [
+     "xss",
+     "yss"
+    ],
+    "occurrences": 66368,
+    "turns_letters": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "X": {
+    "words": [
+     "yss"
+    ],
+    "occurrences": 128448,
+    "turns_letters": [
+     [
+      1,
+      3
+     ]
+    ]
+   }
+  },
+  "3": {
+   "D": {
+    "words": [
+     "ysxssxssyss"
+    ],
+    "occurrences": 29576,
+    "turns_letters": [
+     [
+      4,
+      11
+     ]
+    ]
+   },
+   "G": {
+    "words": [
+     "ysxssxss",
+     "ysxssyss"
+    ],
+    "occurrences": 65077,
+    "turns_letters": [
+     [
+      3,
+      8
+     ]
+    ]
+   },
+   "L": {
+    "words": [
+     "ysxssxssyss"
+    ],
+    "occurrences": 4291,
+    "turns_letters": [
+     [
+      4,
+      11
+     ]
+    ]
+   },
+   "P": {
+    "words": [
+     "ysxssxssyss"
+    ],
+    "occurrences": 46437,
+    "turns_letters": [
+     [
+      4,
+      11
+     ]
+    ]
+   },
+   "S": {
+    "words": [
+     "ysxssxssyss"
+    ],
+    "occurrences": 32824,
+    "turns_letters": [
+     [
+      4,
+      11
+     ]
+    ]
+   }
+  },
+  "4": {
+   "D": {
+    "words": [
+     "ysxssxssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 3094,
+    "turns_letters": [
+     [
+      11,
+      30
+     ]
+    ]
+   },
+   "F": {
+    "words": [
+     "ysxssxssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 10335,
+    "turns_letters": [
+     [
+      11,
+      30
+     ]
+    ]
+   },
+   "G": {
+    "words": [
+     "ysxssyssysxssxssyss"
+    ],
+    "occurrences": 14061,
+    "turns_letters": [
+     [
+      7,
+      19
+     ]
+    ]
+   },
+   "L": {
+    "words": [
+     "ysxssxssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 160,
+    "turns_letters": [
+     [
+      11,
+      30
+     ]
+    ]
+   },
+   "S": {
+    "words": [
+     "ysxssxssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 14142,
+    "turns_letters": [
+     [
+      11,
+      30
+     ]
+    ]
+   },
+   "T": {
+    "words": [
+     "ysxssxssysxssxssyssysxssxssyss",
+     "ysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 4976,
+    "turns_letters": [
+     [
+      11,
+      30
+     ]
+    ]
+   },
+   "X": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 10015,
+    "turns_letters": [
+     [
+      11,
+      30
+     ]
+    ]
+   }
+  },
+  "5": {
+   "D": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 1535,
+    "turns_letters": [
+     [
+      40,
+      109
+     ]
+    ]
+   },
+   "G": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyss",
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 3735,
+    "turns_letters": [
+     [
+      29,
+      79
+     ]
+    ]
+   },
+   "L": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 683,
+    "turns_letters": [
+     [
+      40,
+      109
+     ]
+    ]
+   },
+   "P": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 2392,
+    "turns_letters": [
+     [
+      40,
+      109
+     ]
+    ]
+   },
+   "S": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 2289,
+    "turns_letters": [
+     [
+      40,
+      109
+     ]
+    ]
+   }
+  },
+  "6": {
+   "D": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 342,
+    "turns_letters": [
+     [
+      109,
+      297
+     ]
+    ]
+   },
+   "F": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 684,
+    "turns_letters": [
+     [
+      109,
+      297
+     ]
+    ]
+   },
+   "S": {
+    "words": [
+     "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyss"
+    ],
+    "occurrences": 683,
+    "turns_letters": [
+     [
+      109,
+      297
+     ]
+    ]
+   }
+  }
+ },
+ "decomposition": {
+  "2->4": {
+   "D": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "F": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "X": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "G": [
+    [
+     1,
+     2,
+     5
+    ]
+   ],
+   "S": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "L": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "T": [
+    [
+     1,
+     3,
+     8
+    ]
+   ]
+  },
+  "3->5": {
+   "L": [
+    [
+     1,
+     4,
+     7
+    ]
+   ],
+   "G": [
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   "S": [
+    [
+     1,
+     4,
+     7
+    ]
+   ],
+   "P": [
+    [
+     1,
+     4,
+     7
+    ]
+   ],
+   "D": [
+    [
+     1,
+     4,
+     7
+    ]
+   ]
+  },
+  "4->6": {
+   "D": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "F": [
+    [
+     1,
+     3,
+     8
+    ]
+   ],
+   "S": [
+    [
+     1,
+     3,
+     8
+    ]
+   ]
+  }
+ },
+ "parity": {
+  "even": {
+   "matrix": [
+    [
+     2,
+     3
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "trace": 10,
+   "det": 1,
+   "other_per_gamma": "1 + 2/3 sqrt6",
+   "alpha": "2 + -2/3 sqrt6"
+  },
+  "odd": {
+   "matrix": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "trace": 10,
+   "det": 1,
+   "other_per_gamma": "1/2 + 1/2 sqrt6",
+   "alpha": "2 + -2/3 sqrt6"
+  }
+ },
+ "alpha": "2 + -2/3 sqrt6",
+ "alpha_float": 0.36700683814454815,
+ "stage_10h_window": [
+  0.36700648748934195,
+  0.3670076726336317
+ ],
+ "inside_window": true
+}

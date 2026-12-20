@@ -1,0 +1,304 @@
+{
+ "level": 8,
+ "alpha_star": 0.36700683814454815,
+ "unit_sqrt6": 9.898979485566356,
+ "slope_by_level": {
+  "3": {
+   "mystics": 63,
+   "letters": 10,
+   "words_tested": 1,
+   "mechanical": 1,
+   "window": [
+    0.3333333335,
+    0.3999999998
+   ]
+  },
+  "4": {
+   "mystics": 496,
+   "letters": 29,
+   "words_tested": 1,
+   "mechanical": 1,
+   "window": [
+    0.3636363636818182,
+    0.37499999995833333
+   ]
+  },
+  "5": {
+   "mystics": 3905,
+   "letters": 108,
+   "words_tested": 10,
+   "mechanical": 10,
+   "window": [
+    0.3666666666833333,
+    0.36734693875510205
+   ]
+  },
+  "6": {
+   "mystics": 30744,
+   "letters": 296,
+   "words_tested": 453,
+   "mechanical": 453,
+   "window": [
+    0.3669724770733945,
+    0.36708860758860756
+   ]
+  },
+  "7": {
+   "mystics": 242047,
+   "letters": 1078,
+   "words_tested": 4049,
+   "mechanical": 4049,
+   "window": [
+    0.367003367006734,
+    0.3670103092762887
+   ]
+  },
+  "8": {
+   "mystics": 1905632,
+   "letters": 2939,
+   "words_tested": 32365,
+   "mechanical": 32365,
+   "window": [
+    0.36700648748934195,
+    0.3670076726336317
+   ]
+  }
+ },
+ "longest_by_level": {
+  "3": 10,
+  "4": 29,
+  "5": 108,
+  "6": 296,
+  "7": 1078,
+  "8": 2939
+ },
+ "alpha_window": [
+  0.36700648748934195,
+  0.3670076726336317
+ ],
+ "alpha_mid": 0.36700708006148686,
+ "alpha_star_inside": true,
+ "letters": 2939,
+ "counts": {
+  "y": 538,
+  "s": 1860,
+  "x": 541
+ },
+ "blocks": {
+  "ys": 297,
+  "xss": 540,
+  "yss": 241,
+  "xs": 1
+ },
+ "word": "ysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssxssysxssxssyssysxssxssyssysxssyssysxssxssyssysxssxssxs",
+ "balance": 1,
+ "complexity_turn": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "complexity_xy": [
+  3,
+  5,
+  7,
+  9,
+  11,
+  14,
+  17,
+  19,
+  21,
+  23,
+  25,
+  27,
+  29,
+  31,
+  33,
+  35,
+  37,
+  39,
+  41,
+  43
+ ],
+ "two_level_ratios": [
+  10.8,
+  10.206896551724139,
+  9.981481481481481,
+  9.929054054054054
+ ],
+ "growth": {
+  "word": {
+   "exponent": 0.9987855130431873,
+   "N": [
+    2939,
+    1469,
+    734,
+    367
+   ],
+   "Imax": [
+    248.97638910527374,
+    124.52729026731335,
+    62.12245239337025,
+    31.19423422667923
+   ]
+  },
+  "word_chirality": {
+   "exponent": 0.9955999432705986,
+   "N": [
+    2939,
+    1469,
+    734,
+    367
+   ],
+   "Imax": [
+    206.972898661342,
+    104.20127931680524,
+    52.15642406051014,
+    26.0941929432297
+   ]
+  },
+  "fibonacci": {
+   "exponent": 0.996920717822771,
+   "N": [
+    2939,
+    1469,
+    734,
+    367
+   ],
+   "Imax": [
+    258.721495075386,
+    129.44262010246933,
+    64.68699741221259,
+    32.53636419340394
+   ]
+  },
+  "shuffled": {
+   "exponent": 0.16644891570981296,
+   "exponent_sd": 0.10454949914648887,
+   "N": [
+    2939,
+    1469,
+    734,
+    367
+   ],
+   "Imax": [
+    2.1048013246392445,
+    1.8812850899497957,
+    1.7342736709201372,
+    1.482757263825269
+   ]
+  },
+  "periodic": {
+   "exponent": 0.9976223241000931,
+   "N": [
+    2939,
+    1469,
+    734,
+    367
+   ],
+   "Imax": [
+    326.60812161748635,
+    163.32658380589913,
+    81.66610768243194,
+    40.999372384849465
+   ]
+  }
+ },
+ "sturmian_peaks": [
+  {
+   "m": 1,
+   "f_pred": 0.36700708006148686,
+   "I_pred": 248.7557598587975,
+   "f_meas": 0.36700439453125,
+   "I_meas": 248.97638910527374,
+   "ratio": 1.0008869312075486
+  },
+  {
+   "m": 2,
+   "f_pred": 0.2659858398770263,
+   "I_pred": 40.95532585173254,
+   "f_meas": 0.26598358154296875,
+   "I_meas": 40.90982651542062,
+   "ratio": 0.9988890495835233
+  },
+  {
+   "m": 3,
+   "f_pred": 0.10102124018446057,
+   "I_pred": 3.222197591578264,
+   "f_meas": 0.10102081298828125,
+   "I_meas": 3.2474478490888252,
+   "ratio": 1.0078363467146014
+  },
+  {
+   "m": 4,
+   "f_pred": 0.4680283202459474,
+   "I_pred": 18.424302279338622,
+   "f_meas": 0.46802520751953125,
+   "I_meas": 18.43789412848649,
+   "ratio": 1.0007377130998936
+  },
+  {
+   "m": 5,
+   "f_pred": 0.16496459969256572,
+   "I_pred": 2.922841848719382,
+   "f_meas": 0.1649627685546875,
+   "I_meas": 2.9036076047645305,
+   "ratio": 0.9934193346919271
+  },
+  {
+   "m": 6,
+   "f_pred": 0.20204248036892114,
+   "I_pred": 2.908401878510271,
+   "f_meas": 0.2020416259765625,
+   "I_meas": 2.9288229403770756,
+   "ratio": 1.0070214030659561
+  }
+ ],
+ "fibonacci_peaks": [
+  {
+   "m": 1,
+   "ratio": 1.000162643861215
+  },
+  {
+   "m": 2,
+   "ratio": 1.0037376692381295
+  },
+  {
+   "m": 3,
+   "ratio": 0.9931750319789027
+  },
+  {
+   "m": 4,
+   "ratio": 0.9985400998806616
+  }
+ ],
+ "pair_sites": {
+  "k_peak": 0.322,
+  "spacing_peak": 3.1055900621118013,
+  "I_peak": 3.5573027448814734,
+  "shuffled_max_mean": 2.909133730809608,
+  "shuffled_max_sd": 0.37798095072310867,
+  "p_shuffled": 0.07,
+  "poisson_max_mean": 1.7617147751991764,
+  "p_poisson": 0.0,
+  "ribbons": 24,
+  "sites": 576,
+  "gaps": 552
+ }
+}

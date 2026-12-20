@@ -4,6 +4,22 @@
 
 ---
 
+## Latest result: the turns of a ribbon are a Sturmian word, one slope for every ribbon, and its diffraction is pure point
+
+The word a ribbon spells (Stage 9v) is a concatenation of three blocks `ys`, `xss`, `yss`. Read as turn against straight it is balanced with complexity `k + 1`, and every chain word of the network up to level 8 (32365 words of 100 letters or more) is a factor of the coding of one circle rotation, of slope `alpha = 0.3670071 +- 0.0000006`, and the slope is derived exactly: the two-level rule of Stage 10f gives the block substitution `[[2, 3], [5, 8]]` (even levels) and `[[3, 4], [5, 7]]` (odd), both with eigenvalue `5 + 2 sqrt6 = (sqrt2 + sqrt3)^2`, the growth of the longest chain over two levels, and both with `alpha = 2 - 2 sqrt6 / 3` exactly (`ribbon_slope.py --tests`, Stage 10i). Its Bragg peaks sit at `m alpha` with the Sturmian intensities `N (sin pi m alpha / pi m)^2` to within 1%. Full account in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 10h); `python3 ribbon_diffraction.py --tests` (level 7, about a minute). The note that prompted this, on primes, the monotile and shtukas, is [`PRIMES_AND_MONOTILES.md`](PRIMES_AND_MONOTILES.md).
+
+![Diffraction of the ribbon word and of the pair sites](figures/ribbon_diffraction.png)
+
+**Figure.** (a) A periodic word and the Fibonacci word, at the length of the ribbon word: Bragg peaks. (b) The ribbon word, turn against straight, with the Sturmian prediction in grey. (c) The same letters shuffled. (d) The strongest peak against the prefix length, slope 1 for a Bragg peak. (e) The slopes compatible with every chain word, by level, with `2 - 2 sqrt6 / 3` dashed. (f) The pair sites along the active ribbons of Stage 3: the peak at spacing 3.1 is the one the gaps' histogram gives, and shuffling the gaps keeps it.
+
+- **The pair sites are not ordered beyond their gaps.** 576 sites on 24 ribbons: against the same gaps in random order, `p` = 0.07; against Poisson points, `p` < 0.005.
+- **`x` against `y` is the same rotation** cut into three intervals, `[0, 1 - alpha)`, `[1 - alpha, 1 - alpha/2)`, `[1 - alpha/2, 1)`, with `nu_x = nu_y = alpha/2` exactly (`ribbon_chirality.py`, Stage 10j).
+- **The silent strands** obey the same two-level rule with the parities exchanged: their `x` sequence is Sturmian with slope `(3 - sqrt6)/2`, but which of `alpha`, `beta` follows is not an interval of that rotation.
+
+Limits: the rule behind the slope is checked at levels 2 to 6 and assumed to persist; spectra are of one word of 2939 letters; the pair-site sample is 552 gaps.
+
+---
+
 ## Latest result: a Z2 Gauss law on the cone points, corrected; and hats do tile around a negative cone point
 
 Appendix D of `quantgravbits_arealaw.tex` ties the pair qubits of the Hat Trick sphere to the cone-point bits by a Z2 law. Tested exactly (`spectre-monotile-py/research/toymodel_v13`, 61 checks, run from here by `gauge_seam.py --tests-only`), it stands with corrections, and it leads to a new fact about the hat. Full account in [`GAUGE_SEAM.md`](GAUGE_SEAM.md); labels in `ROADMAP_QUANTUM_GRAVITY.md` (Stage 12).
