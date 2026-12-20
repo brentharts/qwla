@@ -1,0 +1,22 @@
+{
+ "lambda_minpoly": "x**4 - 8*x**2 + 1",
+ "lambda_squared": "sqrt(15) + 4",
+ "unit_norms": {
+  "6": 1,
+  "10": -1,
+  "15": 1
+ },
+ "ribbon_eigenvalue": "x**2 - 10*x + 1",
+ "ribbon_unit_is_sqrt2_plus_sqrt3_squared": true,
+ "ribbon_period_violations": [],
+ "legendre_product": true,
+ "inflation_disc_primes": [
+  2,
+  3,
+  5
+ ],
+ "ribbon_disc_primes": [
+  2,
+  3
+ ]
+}
