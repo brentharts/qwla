@@ -564,6 +564,13 @@ Source: the bipartite vertex graphs of `spectre-monotile-py/spectre_colors.py` a
 - Not done: a graph or coupling that binds the 12 modes to the cone points; other surfaces; any Spectre sphere; where `Q(sqrt10)` enters.
 Pass: the coupling of the cone points derived from a matter model on the tiling, and the parity rule for its chirality. **Done.**
 
+### Stage 14: watched pair qubits; what the later record adds (`hindsight_pairs.py`, `HINDSIGHT.md`; **Numeric**, 4 qubits, 4000 runs per point)
+Source: Li et al., arXiv:2611.08104 (experiment), and the past quantum state of Gammelmark, Julsgaard and Moelmer, arXiv:1305.0681.
+- *The limit (Exact).* A guess about `Z` or `X` of a qubit made from earlier data has `Var Z + Var X >= 1`.
+- *Hindsight (Numeric).* With `Z` and `X` of the four central pairs of the 71-tile tier watched at rate `k`, guesses that also use the later record score 0.97 at `k = 0.2 J` and 0.55 at `10 J`; forward guesses 1.43 and 1.00. With the later record of another run the score is 1.70 or worse. More than about 60% of the record is needed at `k = 2 J`.
+- *Limits.* The watching is a definition; one tier, no bridges, no feedback. No statement about the uncertainty relation or about causation backwards in time.
+- Not done: the same pairs on a periodic patch; whether one tier's record sharpens another.
+
 ## 3. Decisions and kill criteria
 
 | After stage | If this happens | Then |
@@ -585,7 +592,7 @@ Pass: the coupling of the cone points derived from a matter model on the tiling,
 | Document | Role |
 |---|---|
 | `README.md` | The simulator and how to run it |
-| `SPECTRE_QUANTUM_UNIVERSE.md` | The motivation: aperiodic quantum cellular automaton (Lloyd) |
+| `SPECTRE_QUANTUM_UNIVERSE.md` | The motivation: a network of pair qubits on an aperiodic tiling (after Lloyd) |
 | `SPECTRE_QEC_CODES.md` | Erasure-correcting codes and gauge sectors (Li-Boyle, Batle-Bednorz) |
 | `SPECTRE_PHASON_FLIPS.md` | What a tiling rearrangement does, with the measured numbers |
 | `HAT_TIME.md` | The Hat Trick ball: ring bits, quantisation levels, two kinds of handedness |
@@ -595,6 +602,7 @@ Pass: the coupling of the cone points derived from a matter model on the tiling,
 | `SEAM_CONES.md` | A Hat Trick pentagon glued into a wrapped Spectre patch: seam deficits, the -660 identity, comparison with Stage 9g, dependence on `k` |
 | `HAT_SEAM_CHIRALITY.md` | Whether the mirror asymmetry of the drawn seams follows `chi4` (it does not, with a coarse measure) |
 | `PRIMES_AND_MONOTILES.md` | The analogy table that came in with Stage 10h (primes, monotile, shtukas), sorted into theorems and metaphors |
+| `HINDSIGHT.md` | Watched pair qubits: how well a past measurement can be guessed with the later record |
 | this file | The ordered plan and its stopping rules |
 
 ## 5. Open items inherited from the papers
