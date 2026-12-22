@@ -1,4 +1,7 @@
-# Tri-Spectre Quantum Network
+## Papers
+- https://doi.org/10.21203/rs.3.rs-12216505/v1 "Proto-Experience in Dead Stars? Diósi–Penrose Bounds on Superfluid Vortices and Pulsar Glitches"
+
+## Tri-Spectre Quantum Network (a toy model)
 
 **A Coupled Multi-Scale Quantum Simulator Built on Chiral Aperiodic Einstein Monotiles**
 
