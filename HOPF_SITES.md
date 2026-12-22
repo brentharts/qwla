@@ -41,6 +41,10 @@ The Heisenberg model on the 30 edges, `H = sum_edges S_i.S_j`, on the 4096 state
 
 So the quantum ground state has the signs of an antiferromagnet on neighbours and second neighbours (negative, then positive), but on the antipodal pairs, the orthogonal ones, it has -0.139 where a classical antiferromagnet would give +0.25. For two spin-1/2 the correlation runs from -0.75 (singlet) to +0.25 (triplet), so the 6 clasp pairs sit 0.39 of the way from triplet to singlet. This is frustration: the icosahedron cannot be two-coloured.
 
+![The three pair classes of a cone point, and the ground-state correlation in each](figures/cone_point_pairs.png)
+
+**Figure.** (a) The icosahedron of cone points, with the 5 neighbours (solid), 5 second neighbours (dashed) and one antipode (dotted) of the open point. (b) `<S_i.S_j>` in the exact ground state against the antiferromagnetic product state `-cos(theta)/4`. The signs agree on the first two classes and disagree on the 6 antipodal pairs. Drawn by `make_note_figures.py cone_point_pairs`.
+
 ## 3. What this does and does not show
 
 - It gives the Stage 4i dictionary one concrete, finite instance: 12 Bloch points, 3 overlaps, 6 clasps. Nothing in the dictionary was changed.

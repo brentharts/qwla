@@ -23,6 +23,10 @@ A note came in with Stage 10h (`shutka-monotile.odt`): four scripts and a table 
 
 None of the four was added to the repository. Their one transferable idea is the comparison panel, and that is in `figures/ribbon_diffraction.png`.
 
+![Spectra of the ribbon rotation, the Fibonacci word, the square-free numbers and the primes, and the height of the strongest peak against length](figures/sieve_spectra.png)
+
+**Figure.** (a) Peak height per site, `|sum_n (w_n - mean) e^(-2 pi i f n)| / N`, at `N = 2^16`. The ribbon row is the ideal rotation of slope `2 - 2 sqrt6/3` that Stage 10i derives, not a measured chain word. (b) The strongest peak of each against `N`. For the two rotations and the square-free numbers it stays constant from `N = 2^10` to `2^22`, as a Bragg peak must; for the primes it falls like `1/ln N`; for the ribbon letters in random order it falls like noise. The primes do show peaks, at simple fractions: every prime but 2 is odd, so the peak at 1/2 has height 1 *per prime*. It fades per site only because the primes thin out. That is the difference section 1 draws between removing multiples of `p^2` and multiples of `p`. Drawn by `make_note_figures.py sieve_spectra`.
+
 ## 3. What was done instead (Stage 10h)
 
 The question the note's second script asks, "is this sequence periodic, quasi-periodic or random?", has a sharp answer for the sequence this repository produces: the word a ribbon spells (Stages 9u to 10g). Read as turn against straight, it is a **Sturmian word**, the coding of one circle rotation of slope `alpha = 0.3670071 +- 6 x 10^-7`, the same for every chain of every tree up to level 8, consistent with `2 - 2 sqrt6 / 3`. Its diffraction is pure point with Bragg peaks at `m alpha` and the intensities `N (sin(pi m alpha) / (pi m))^2`, measured to 1%. So the ribbon is, in the note's language, on the "quasicrystal" side of the table together with the Fibonacci chain, and nothing in it is on the side of the primes.

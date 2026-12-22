@@ -80,6 +80,10 @@ So the pattern holds at the second spin: entropy tracks the boundary of the regi
 
 Set beside 3C and 3C2, the three ground states give 0.068 (level 2), 0.077 (spin 1/2, level infinity) and 0.092 (spin 1) per cut edge, and 0.028, 0.234 and 0.352 per puncture. So the per-edge coefficient is not fixed by symmetry: it varies by about a third over the three cases. What changes most is the volume term, which nearly vanishes at level 2, where the state is a free state with nearest-neighbour correlations only. Of the three, the level-2 state is the one whose entropy has the form of an area law. Levels 3 and up are in 3C4.
 
+![Entropy of every region against the edges it cuts, at level 2 and for spin 1/2](figures/corner_entropy.png)
+
+**Figure.** The entropy of all 2047 regions of cone points against the number of icosahedron edges they cut; symbols give the number of cone points in the region (shifted slightly sideways for clarity, and many regions coincide by symmetry). (a) At level 2 the points fall on nearly one line: the cut alone gives R^2 = 0.98. (b) For spin 1/2 regions of different size separate at the same cut: the cut alone gives 0.75, and cut and size together 0.96. The vertical scales differ. Drawn by `make_note_figures.py corner_entropy`.
+
 ### C4. Levels 3 and up: the volume term grows smoothly with the level (Exact numerics on 75 regions)
 
 `anyon_entropy.py` (about 100 seconds) computes the entropy of a region at any level. Above level 2 the state space is not a tensor product, so the entropy is the anyonic one: the operators of a disc A form a Temperley-Lieb algebra, the space splits by the total charge c of A, and S(A) = sum_c p_c [ -ln p_c + S(rho_c) + ln d_c ] with d_c the quantum dimension (**Known**, the entropy defined with the quantum trace; I used the formula from memory and did not re-read a source, and it is tested at both ends below).

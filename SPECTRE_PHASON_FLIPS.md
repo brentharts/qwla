@@ -19,6 +19,12 @@ All **Counted** (class 0, level 3, step 0.03):
 - The tetrad flux is zero for every flip, so geometry (flux) and connectivity (contact graph) disagree. This is not a magnetic-reconnection analogue: there is no field or non-ideal term on a planar tile. **Negative** for that reading.
 - Area `n_O + 2 n_G` is conserved in a closed cluster while the number of Mystic pairs `n_G` changes (0.32 of 163 area-conserving events at `rho = 7`). The area ledger of the Hamiltonian is therefore respected by a flip, and the pair count (the qubit-carrying tiles) is not.
 
+**Later result.** At generic phases and radius 60 to 100 (Roadmap, Stage 3) no closed cluster was found: every flip is a ribbon of tiles that crosses the whole region, and the clusters counted above were seen through a radius-14 window.
+
+![A silent and an active ribbon of flipped tiles](figures/ribbon_1_silent_vs_active.png)
+
+**Figure.** Two such ribbons, straightened. (a) 60 tiles, none at a pair site: the flip changes no qubit pair. (b) 85 tiles with pair sites all along: the flip destroys and creates pairs. Drawn by `make_ribbon_figures.py`.
+
 ## 3. Parity sectors (correction)
 
 The parity-sector gap in `SPECTRE_QEC_CODES.md` is `sqrt(15)/5 = 0.7746`, not 0.7483; the formula was right and the decimal wrong. The minority orientation class is the Mystic tiles, with frequency `(5 - sqrt(15))/10 = 0.1127`; the ratio of majority to minority frequency is `4 + sqrt(15) = lambda^2`, the same number that fixes the inflation ratio. Tile counts per level, 1, 9, 71, 559, 4401, 34649, agree with `N_k = 8 N_{k-1} - N_{k-2}`; minority counts at levels 1 to 5: 1, 8, 63, 496, 3905. **Exact / Counted.**

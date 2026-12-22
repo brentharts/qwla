@@ -2,7 +2,9 @@
 
 ## Abstract
 
-Building on our coupled three-tier Spectre quantum simulator (`TriSpectreNetwork` across **9**, **71**, and **559** tiles), we connect the architecture to recent breakthroughs in **aperiodic monotile quantum error-correcting codes (QECCs)**. Following Li and Boyle’s quasicrystal code construction [1] and its extension to the Hat and Spectre monotiles by **Batle and Bednorz (2026)** [2], we examine how strong local indistinguishability, unique hierarchical deflation, orientation-parity superselection sectors under the hexagonal subgroup $G_6 = \mathbb{R}^2 \times C_6$, and gauge mergers under $SE(2)$ provide a rigorous coding-theoretic foundation for our multi-scale Spectre quantum computer.
+Building on our coupled three-tier Spectre quantum simulator (`TriSpectreNetwork` across **71**, **559**, and **4401** tiles), we connect the architecture to recent breakthroughs in **aperiodic monotile quantum error-correcting codes (QECCs)**. Following Li and Boyle’s quasicrystal code construction [1] and its extension to the Hat and Spectre monotiles by **Batle and Bednorz (2026)** [2], we examine how strong local indistinguishability, unique hierarchical deflation, orientation-parity superselection sectors under the hexagonal subgroup $G_6 = \mathbb{R}^2 \times C_6$, and gauge mergers under $SE(2)$ relate to our multi-scale Spectre quantum computer. The codes of [2] live on infinite tilings, and `TriSpectreNetwork` does not implement them: its qubits sit on bump-and-dent pairs and carry no error correction. What the two share is the tiling.
+
+*Updated 2026-12-22 to match the code: the tiers are 71, 559 and 4401 tiles (the 9-tile patch has no pair, so no qubit), and Section 4 now separates what exists from what is proposed.*
 
 ## 1. Why Aperiodic Monotiles Naturally Form Quantum Error-Correcting Codes
 
@@ -12,7 +14,7 @@ In conventional stabilizer or surface codes, logical qubits are protected agains
 
 2. **Local Recoverability (H2):** Because every Spectre tiling admits an infinite, unique decomposition into higher-order supertiles (the Spectre unique-hierarchy theorem [3]), removing a bounded region $K$ leaves its complement $K^c$ uniquely determining the deleted tiles (unconditionally for nonsingular tilings via the 4:2 cut-and-project torus parametrization) [2]. Distinct orbits cannot agree outside $K$, ensuring off-diagonal Knill–Laflamme matrix elements vanish.
 
-For our **Tri-Spectre Quantum Network**, this means the **9-**, **71-**, and **559-tile** substitution patches (`QC-9`, `QC-71`, and `QC-559`) are not arbitrary graphs: they represent finite deflation/inflation levels of an intrinsic erasure-correcting code where bounded vertex or tile erasures close up at a rate governed by the squared substitution $\sigma^2$ [2]:
+For our **Tri-Spectre Quantum Network**, this means the **71-**, **559-**, and **4401-tile** patches (`QC-71`, `QC-559`, and `QC-4401`) are not arbitrary graphs: they are finite pieces of tilings on which such a code is defined. The conditions themselves are proven for infinite tilings, and erasure correction for the nonsingular ones; for finite patches, [2] leaves the question open. In the infinite setting, an erasure is reduced step by step by the squared substitution $\sigma^2$, and the radius that can be corrected after $n$ steps, up to a bounded remainder that [2] does not evaluate, is
 
 $$
 r_n \approx a\,(4 + \sqrt{15})^n
@@ -30,7 +32,7 @@ Batle and Bednorz show that—unlike Penrose, Ammann–Beenker, or Fibonacci til
 
 * **Twelve Rotational Orientations:** In a planar Spectre tiling, all tiles appear at integer multiples of $30^\circ$, partitioning into **6 even orientations** ($0^\circ, 60^\circ, \dots, 300^\circ$) and **6 odd orientations** ($30^\circ, 90^\circ, \dots, 330^\circ$).
 
-* **Handedness Reversal Under Single Substitution $\sigma$:** Each Mystic cluster consists of one even and one odd Spectre, while single Spectres carry the reference parity. Because a single substitution step $\sigma$ reverses orientation parity, the chirality-preserving substitution is $\sigma^2$, with matrix:
+* **Handedness Reversal Under Single Substitution $\sigma$:** Each Mystic cluster consists of one even and one odd Spectre, while single Spectres carry the reference parity. Because a single substitution step $\sigma$ reverses orientation parity in the convention of [2], the chirality-preserving substitution is $\sigma^2$, with matrix:
 
 $$
 M_{\text{Spec}}^2 = \begin{pmatrix} 7 & 8 \\ 48 & 55 \end{pmatrix}, \qquad \lambda_+(\sigma^2) = (4 + \sqrt{15})^2 = 31 + 8\sqrt{15}
@@ -43,6 +45,10 @@ f_{\text{even}} = \frac{5 + \sqrt{15}}{10} \approx 0.8873, \qquad f_{\text{odd}}
 $$
 
 In $LI_2$—obtained by rotating any tiling in $LI_1$ by $R_{30}$ ($30^\circ$)—these frequencies swap.
+
+![The minority orientation class on a 559-tile patch, and the share of even tiles against region size](figures/orientation_parity.png)
+
+**Figure.** (a) The level-3 patch: 63 of 559 tiles are in the minority orientation class. (b) The share of even-oriented tiles in a region, for the two classes: line, the mean; band, the smallest and largest value over every region that lies inside the 4401-tile patch (a region is a tile and the tiles nearest to it; 3047 regions of 3 tiles, 1066 of 150). The bands are separated by the gap $\sqrt{15}/5$ of Section 3 and already stop touching 1/2 at 3 tiles: in this patch a majority vote over any 3 neighbouring tiles tells the two sectors apart. The $LI_2$ curve is the $LI_1$ curve turned by $30^\circ$, not a second measurement. Drawn by `make_note_figures.py orientation_parity`.
 
 ## 3. Gauge Groups and Superselection: Why Symmetry Choice Matters
 
@@ -57,7 +63,7 @@ A central discovery of Batle and Bednorz (2026) is how the **choice of gauged is
 ### Implications for `TriSpectreNetwork`
 
 1. **Operating Under $G_6$ (Discrete $60^\circ$ Substrate Symmetry):**
-   In `spectremodel.py` and `quantumspectremodel.py`, edge vectors are constructed from $60^\circ$ trigonometric increments ($\cos 60^\circ = \tfrac{1}{2}$, $\sin 60^\circ = \tfrac{\sqrt{3}}{2}$) and child tiles fan out across $60^\circ$ sectors. Relative to $G_6 = \mathbb{R}^2 \times C_6$, the Spectre code decomposes into a direct sum of two erasure-correcting sectors:
+   The exact patches of `spectre_exact.py`, which `quantumspectremodel.py` uses, place child supertiles at rotations by multiples of $60^\circ$ only; the single $30^\circ$ turn is that of the second tile of each Mystic. Every patch the code builds therefore lies in the same sector. Relative to $G_6 = \mathbb{R}^2 \times C_6$, the Spectre code decomposes into a direct sum of two erasure-correcting sectors:
 
    $$
    \mathcal{C}_{\text{Spec}} = \mathcal{C}_{\text{Spec}}^{(1)} \oplus \mathcal{C}_{\text{Spec}}^{(2)}
@@ -70,27 +76,27 @@ A central discovery of Batle and Bednorz (2026) is how the **choice of gauged is
    $$
 
 2. **Operating Under Continuous $SE(2)$ (Frame-Independent Continuum Limit):**
-   When continuous $30^\circ$ rotations $R_{30}$ are treated as gauge redundancies, the even/odd orientation label is frame-dependent and merges ($\mathcal{C}_{\text{Spec}}^{(1)} = \mathcal{C}_{\text{Spec}}^{(2)}$) [2]. In our coupled three-tier computer (`QC-9`, `QC-71`, `QC-559`), enforcing $R_{30}$-covariance across scales corresponds to merging parity sectors so that cross-tier entanglement operates over a unified, rotationally gauged quantum code space.
+   When continuous $30^\circ$ rotations $R_{30}$ are treated as gauge redundancies, the even/odd orientation label is frame-dependent and merges ($\mathcal{C}_{\text{Spec}}^{(1)} = \mathcal{C}_{\text{Spec}}^{(2)}$) [2]. The network makes no use of this: its Hamiltonian contains no orientation label. Its couplings depend only on distances between tile centroids, so they are unchanged when a patch is turned by any angle, $30^\circ$ included.
 
 ## 4. Mapping Batle & Bednorz (2026) onto Our Codebase
 
-The theoretical constructs in [2] map directly onto concrete extensions we can build into `spectremodel.py`, `quantumspectremodel.py`, and `tri_spectre_qc.py`:
+The constructs in [2] suggest extensions of `quantumspectremodel.py` and `tri_spectre_qc.py`. Only the first has been started:
 
-* **Parity Bookkeeping Across Generations ($k = 1, 2, 3$):**
-  Because a single substitution $\sigma$ flips orientation parity while $\sigma^2$ preserves it [2], our three tiers—$k=1$ (**9 tiles**), $k=2$ (**71 tiles**), and $k=3$ (**559 tiles**)—alternate parity between $k=1$ and $k=2$, while $k=1 \to k=3$ represents a full $\sigma^2$ chirality-preserving inflation step. Tracking each tile's $30^\circ$ orientation index $m \in \{0, \dots, 11\}$ in `tile.data["orientation_step"]` allows `TriSpectreNetwork` to compute the exact finite-patch parity observable $N_K^{\text{even}}$ at each scale.
+* **Parity Bookkeeping Across Generations ($k = 2, 3, 4$). Counted:**
+  The odd-oriented tiles number 1, 8, 63 and 496 in the patches of 9, 71, 559 and 4401 tiles, and they are exactly the second tiles of the Mystics. The even class is the majority at **every** generation: the parity does not alternate here, because the slots of the construction are turned by multiples of $60^\circ$. The alternation under a single $\sigma$ belongs to the convention of [2], where each step also swaps the label. The figure in Section 2 shows the finite-patch share of even tiles. The network itself does not track it; storing each tile's orientation index $m \in \{0, \dots, 11\}$ in `tile.data` is **not done**.
 
-* **Simulated Erasure & Deflation Recovery:**
-  Using `Step 1`'s `State` simulator and `Step 2`'s `SubstitutionPatch`, we can simulate local erasure of a bounded cluster of vertices/tiles in `QC-559` (e.g., tracing out or depolarizing a local patch $K$) and verify that cross-tier entanglement with `QC-71` and `QC-9` preserves logical correlations across scales.
+* **Simulated Erasure & Deflation Recovery. Not done:**
+  Two separate tests are possible. The *geometric* one asks whether the tiles outside an erased region determine the tiles inside it; it needs no quantum simulation, and `SPECTRE_PHASON_FLIPS.md` reports that erasing a single tile never leaves the inside ambiguous (184 cases). The *quantum* one would trace out or depolarise some pair qubits of `QC-4401` and ask what `QC-559` and `QC-71` still know. With the default budget of 4 qubits per tier that would test the hand-made bridges between tiers, not the code of [2].
 
-* **Rank-4 First Cohomology ($H^1(\Omega, \mathbb{C}) = \mathbb{C}^4$):**
-  As highlighted in Section 5 of Batle and Bednorz [2, 4], the Spectre hull carries rank-4 first cohomology $H^1(\Omega, \mathbb{C}) = \mathbb{C}^4$, analogous to the $H^1(T^2) = \mathbb{Z}^2$ topological degeneracy of the toric code. In finite toroidal approximants of our Spectre network, these four cohomological generators provide a natural target for encoding **4 logical flux/topological qubits** across the multi-scale monotile mesh.
+* **Rank-4 First Cohomology ($H^1(\Omega, \mathbb{C}) = \mathbb{C}^4$). Not done:**
+  As highlighted in Section 5 of Batle and Bednorz [2, 4], the Spectre hull carries rank-4 first cohomology $H^1(\Omega, \mathbb{C}) = \mathbb{C}^4$, analogous to the $H^1(T^2) = \mathbb{Z}^2$ topological degeneracy of the toric code. In finite toroidal approximants of our Spectre network, these four cohomological generators provide a natural target for encoding **4 logical flux/topological qubits** across the multi-scale monotile mesh. No toroidal approximant is built here, and [2] leaves their code dimension open.
 
 ## 5. Summary Comparison Across the Theoretical Stack
 
 | Conceptual Layer | Reference | Contribution to the Spectre Quantum Computer | 
 | ----- | ----- | ----- | 
-| **Chiral Monotile & Substitution** | Smith et al. (2023) [3] | Defines the 14-vertex `Tile(1,1)` Spectre, Mystic clusters, and the $N_k = 8N_{k-1} - N_{k-2}$ ($9, 71, 559$) hierarchy. | 
-| **Quantum Universe & QCA** | Lloyd (2013) [5] | Frames local vertex-to-vertex interactions as an aperiodic Quantum Cellular Automaton where quantum fluctuations and metric geometry co-evolve. | 
+| **Chiral Monotile & Substitution** | Smith et al. (2023) [3] | Defines the 14-vertex `Tile(1,1)` Spectre, Mystic clusters, and the $N_k = 8N_{k-1} - N_{k-2}$ ($9, 71, 559, 4401$) hierarchy. | 
+| **Quantum Universe & QCA** | Lloyd (2013) [5] | Motivates treating the network as interacting qubits whose state and geometry are linked. The couplings are long-ranged, so it is not a strict cellular automaton (`SPECTRE_QUANTUM_UNIVERSE.md`). | 
 | **Monotile QEC & Gauge Sectors** | Batle & Bednorz (2026) [2] | Proves erasure-correction conditions (H1/H2) for the Spectre, establishes the $(5 \pm \sqrt{15})/10$ orientation-class frequencies, and distinguishes $G_6$ hybrid memory from $SE(2)$ sector merger. | 
 
 ## References

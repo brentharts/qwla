@@ -32,6 +32,10 @@ The moduli count of Stage 7 is for flat metrics on the sphere with cone points o
 
 The 12 cone points of `HAT_TIME.md` are the 12 pentagons of the ball, each with a ring of 5 hats and one bit. In the glued surface one of them is replaced by a gap of the wrapped patch. What is shared is the combinatorial type: a pentagon, with corner angles in multiples of 30 degrees (the same unit as the Spectre deficits of Stage 7). The gap is **not** the ball's pentagon: its sides are unequal (0.79 to 1.00 of the tile edge) and its angles are 120/90/120/90/120, not 108 or 120 throughout. The seam ledger uses the outline of the pentagon only (its five corner angles), so the ring bit of the replaced pentagon does not enter it; whether the two tilings of that ring change what can be glued is not tested.
 
+![Area strain and shear of the ball for a rigid, a global and a local attachment](figures/seam_glue_compare.png)
+
+**Figure.** What it costs to make the ball's pentagon meet the unequal sides of the gap: area strain (top) and shear (bottom) on the near half of the ball. Left, the rigid ball misses the gap's corners by up to 0.118 (side 0.94). Middle, one deformation of the whole ball still misses by 0.109. Right, bending near the face closes the gap exactly, with strain concentrated around the pentagon (shear ratio up to 2.17).
+
 ## 6. How much depends on `k` (**Counted**)
 
 The first pentagonal gap is not the same for every patch order (`spectre_gap_by_k.py`; angle steps 0.25, or 0.5 for `k = 5`):
