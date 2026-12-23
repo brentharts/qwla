@@ -28,6 +28,7 @@ Scripts are run from the repository root. Those marked * need more than this rep
 | [`fig_stage4_geometry.png`](fig_stage4_geometry.png) | Mutual information against distance, and entropy against the boundary cut | `make_figures_entanglement.py` | [`README.md`](../README.md) |
 | [`corner_entropy.png`](corner_entropy.png) | Entropy of all 2047 regions of the 12 cone points against the edges they cut | `make_note_figures.py` | [`NULL_CONE_CONNECTIONS.md`](../NULL_CONE_CONNECTIONS.md) |
 | [`hindsight_pairs.png`](hindsight_pairs.png) | How well a past measurement of a watched pair qubit can be guessed, with and without the later record | `hindsight_pairs.py` | [`HINDSIGHT.md`](../HINDSIGHT.md) |
+| [`hindsight_control.png`](hindsight_control.png) | The same test for Spectre, periodic, random and uncoupled pairs: coupling strength matters, the tiling does not | `hindsight_control.py` | [`HINDSIGHT.md`](../HINDSIGHT.md) |
 
 ## Orientation classes and error correction
 
