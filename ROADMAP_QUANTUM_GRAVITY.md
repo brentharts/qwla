@@ -569,7 +569,8 @@ Source: Li et al., arXiv:2611.08104 (experiment), and the past quantum state of 
 - *The limit (Exact).* A guess about `Z` or `X` of a qubit made from earlier data has `Var Z + Var X >= 1`.
 - *Hindsight (Numeric).* With `Z` and `X` of the four central pairs of the 71-tile tier watched at rate `k`, guesses that also use the later record score 0.97 at `k = 0.2 J` and 0.55 at `10 J`; forward guesses 1.43 and 1.00. With the later record of another run the score is 1.70 or worse. More than about 60% of the record is needed at `k = 2 J`.
 - *Limits.* The watching is a definition; one tier, no bridges, no feedback. No statement about the uncertainty relation or about causation backwards in time.
-- Not done: the same pairs on a periodic patch; whether one tier's record sharpens another.
+- *Does the tiling matter (Numeric; negative; `hindsight_control.py`).* The 8 four-pair arrangements of the 4401-tile patch score inside the range of four periodic lattices at equal coupling strength, at `k` = 0.2, 1 and 5 `J`. The rms coupling sets the score. A four-pair test cannot see aperiodicity, since any finite cluster can be repeated periodically.
+- Not done: a many-pair quantity compared with periodic approximants of the tiling; whether one tier's record sharpens another.
 
 ## 3. Decisions and kill criteria
 
